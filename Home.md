@@ -3,7 +3,7 @@
 Welcome gentlemen to the project with codename Calaf!
 Why Calaf? Because OMS is a three-letter abbreviation that bothers AEGEE since 2009, and because we are computer scientists and we love codenames. So let's just use the name of a guy who sings "I'll win" (from Giacomo Puccini's [Turandot](http://en.wikipedia.org/wiki/Turandot))
 
-# First things first:  [How can I help (even if I am not a technical person)?](https://bitbucket.org/aegeeitc/oms-core/wiki/Help%20from%20non-technical)
+# First things first:  [How can I help (even if I am not a technical person)?](https://github.com/aegee/oms-core/wiki/Help%20from%20non-technical)
 ## Then: [why you should join the project (as technical person)](https://github.com/aegee/oms-core/wiki/Why%20should%20you%20join%20the%20project%3F)
 
 Once you cleared that out, keep reading! 
@@ -22,7 +22,7 @@ $ git clone https://github.com/AEGEE/oms-core.wiki.git
 
 ## Wiki info and features
 
-If you are in doubt of how to use the wiki, check the [Example page](https://bitbucket.org/aegeeitc/oms-core/wiki/Example%20page). It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+If you are in doubt of how to use the wiki, check the [Example page](https://github.com/aegee/oms-core/wiki/Example%20page). It uses [Markdown](http://daringfireball.net/projects/markdown/) syntax.
 
 As written already, the wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately. More info again on the example page.
 
